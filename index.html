@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="refresh" content="0; url=about.html" />
+  <title>Sarvatah</title>
+</head>
+<body>
+  <script src="config.js"></script>
+<script>window.location.replace('about.html');</script>
+<script>
+(function(){try{fetch(API_BASE+'/api/page-visit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:'index',referrer:document.referrer||''})}).catch(function(){});}catch(e){}}());
+</script>
+<script src="common.js"></script>
+</body>
+</html>
